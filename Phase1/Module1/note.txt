@@ -1,0 +1,11 @@
+2. How to "See" the history properly
+To confirm your rebase worked and see that your hotfix/urgent-patch is now sitting correctly after the main branch work, run this command in your terminal:
+
+git log --oneline --graph --all
+
+3. Interpreting what you see:
+--oneline: Shrinks the commit hash so you can see more in one go.
+
+--graph: This is the magic part. It draws the lines showing how branches split and join.
+
+--all: Shows you every branch, not just the one you are currently on.

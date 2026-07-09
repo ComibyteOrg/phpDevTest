@@ -1,0 +1,87 @@
+Connecting a datbase with proper security 
+
+For each file use 
+    declear(strict_mode=1) // to make us know  its atrict with type linting 
+
+We will also need to create a pdod connection 
+    dns woould be equal host (Mysql, sqlite...) and dbname (Database name) and charset 
+
+- The we would need to connect 
+    new PDO (the dns, username, password, [
+        PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION, 
+        PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH MODE 
+    ])
+
+
+- Create an sql security method 
+public function query(string $sql, array params =  []){
+    $stmt = $this->pdo->prepare(#sql)->execute(params)
+    return $stmt 
+}
+
+
+
+
+
+Creating a Router 
+-- First Method is to create an htaccess file to route files and allow filess without the extension 
+
+```.htaccess 
+    RewriteEngine = on 
+    RewriteCond %{REQUEST_FILENAME} !-f 
+    RewriteRule ^ index.php [QSA,L] 
+
+- Next create Your router 
+    class Router{
+        private $routes = []
+
+        public function add(string $method, string $url, string $controller, $action){
+            $this->routes[$method][$url] = ['controller' => $controller, 'action' => $action];
+        }
+
+        public function dispatch(string $url){
+            $method = $_SERVER['REQUEST_METHOD'];
+
+            if(isset($this->routes[$method][$url])){
+                $route = $this->routes[$method][$url];
+
+                if(class_exist($route['controller'])){
+                    $controller = $route['controller'];
+                    $action = $route['action'];
+
+                    if(method_exist($action)){
+                        $controller = new $controller();
+                        $controller->$action;
+                    }else{
+                        die('Method does Not seem to exist');
+                    }
+                }else{
+                    die('Controller Not Found');
+                }
+            }else{
+                http_response_code(404);
+                echo "404 - Page Not Found";
+            }
+        }
+    }
+
+
+- Using it in your Index 
+    require_once('Router.php');
+    require_once('PageController.php');
+
+    $router = new Router();
+
+    $router->add('get', '/', PageController::class, 'home');
+
+    $url = parse($_SERVER['REQUEST_URI', PHP_URL_PATH]) ?? '/';
+    $router->dispatch($url);
+
+
+
+- In the controller 
+    class PageController{
+        public function home(){
+            echo "Home Page";
+        }
+    }

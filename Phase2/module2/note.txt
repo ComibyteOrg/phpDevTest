@@ -1,0 +1,16 @@
+To become a cms architecet they are things we need to know 
+
+THE CORE CONCEPT 
+1. add_action: We are telling wordpress to run an action when an event happens.     
+    e.g wp_login : (Runs whn someonee logs in)
+    wp_enqueue_script : (Run this to load CSS)
+2. add_filter : This tells wordpress to modify your data, and give it back to you when its done 
+    e.g the_content: (Change the text of the post before it delays)
+
+
+THE PROFESSIONAL STANDARD 
+Agencies rarely use add custom plugins to their functions.pgp. Because one they change theme, all the plugins feature disapeas. Now to solve this we make sure our lugin are part of the mu_plugins (Must Use Plugins). This is often located in the wp_content/mu_plugins/
+Reason 
+- It cannot be deactivated by clients from the wordpress dashboard 
+- They load firt before any other plugin 
+- This is where we put all our system core architectre code. E.g routing, security header, site-wide modification 
