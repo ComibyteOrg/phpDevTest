@@ -1,0 +1,40 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "Shirt 1",
+            "description": "Description 1",
+            "price": 100
+        },
+        {
+            "id": 2,
+            "name": "Fila Shoe",
+            "description": "Description 2",
+            "price": 200
+        },
+        {
+            "id": 3,
+            "name": "Gucci Bag",
+            "description": "Description 3",
+            "price": 300
+        }, 
+        {
+            "id": 4,
+            "name": "Fila Bag",
+            "description": "Description 4",
+            "price": 400
+        }, 
+        {
+            "id": 5,
+            "name": "Balenciaga Shirt",
+            "description": "Description 5",
+            "price": 500
+        }, 
+        {
+            "id": 6,
+            "name": "Product 6",
+            "description": "Description 6",
+            "price": 600
+        }
+    ]
+}

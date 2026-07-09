@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Sidebar Design Simulation Test</title>
+</head>
+<body>
+    
+    <div class="sidebar">
+        <h1>Customee</h1>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#"> Pricing </a></li>
+            <li><a href="#"> Blog </a></li>
+            <li><a href="#"> Careers </a></li>
+            <li><a href="#"> Help </a></li>
+            <li><a href="#"> Views </a></li>
+        </ul>
+    </div>
+   <main>
+        <header>
+            <div class="logo">Logo: BEM (Block Element Modifier)</div>
+
+            <div class="menuicon">
+                &#9776;
+            </div>
+        </header>
+
+        <div class="products">
+
+            <div class="product">
+                <div class="product-image">Product 1</div>
+                <div class="product-description">
+                    <h2>Product Title</h2>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Explicabo ab dignissimos aliquam impedit sit dolorem eveniet quo hic necessitatibus libero.</p>
+                    <button>Buy Now</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="product-image">Product 2</div>
+                <div class="product-description">
+                    <h2>Product Title</h2>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Explicabo ab dignissimos aliquam impedit sit dolorem eveniet quo hic necessitatibus libero.</p>
+                    <button>Buy Now</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="product-image">Product 3</div>
+                <div class="product-description">
+                    <h2>Product Title</h2>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Explicabo ab dignissimos aliquam impedit sit dolorem eveniet quo hic necessitatibus libero.</p>
+                    <button>Buy Now</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="product-image">Product 4</div>
+                <div class="product-description">
+                    <h2>Product Title</h2>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Explicabo ab dignissimos aliquam impedit sit dolorem eveniet quo hic necessitatibus libero.</p>
+                    <button>Buy Now</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="product-image">Product 5</div>
+                <div class="product-description">
+                    <h2>Product Title</h2>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Explicabo ab dignissimos aliquam impedit sit dolorem eveniet quo hic necessitatibus libero.</p>
+                    <button>Buy Now</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="product-image">Product 6</div>
+                <div class="product-description">
+                    <h2>Product Title</h2>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Explicabo ab dignissimos aliquam impedit sit dolorem eveniet quo hic necessitatibus libero.</p>
+                    <button>Buy Now</button>
+                </div>
+            </div>
+
+        </div>
+   </main>
+
+
+   <script>
+       const menuicon = document.querySelector('.menuicon');
+       const sidebar = document.querySelector('.sidebar');
+       menuicon.addEventListener('click', () => {
+           sidebar.classList.toggle('open');
+       })
+   </script>
+
+</body>
+</html>
