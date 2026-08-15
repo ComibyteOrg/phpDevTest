@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Aura Estates - Browse Our Collection</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "secondary-fixed": "#ffe088",
+                        "surface-container-high": "#e9e8e7",
+                        "secondary": "#735c00",
+                        "secondary-container": "#fed65b",
+                        "tertiary-container": "#1e1f1e",
+                        "surface-bright": "#fbf9f9",
+                        "inverse-primary": "#c2c7ce",
+                        "on-background": "#1b1c1c",
+                        "primary": "#03060a",
+                        "surface-container-low": "#f5f3f3",
+                        "primary-fixed-dim": "#c2c7ce",
+                        "surface": "#fbf9f9",
+                        "tertiary": "#050605",
+                        "on-secondary-container": "#745c00",
+                        "surface-variant": "#e4e2e2",
+                        "outline-variant": "#c5c6ca",
+                        "error": "#ba1a1a",
+                        "on-tertiary": "#ffffff",
+                        "on-surface-variant": "#44474a",
+                        "on-surface": "#1b1c1c",
+                        "on-primary-container": "#82878d",
+                        "surface-tint": "#5a5f65",
+                        "primary-container": "#1a1f24",
+                        "surface-container": "#efeded",
+                        "surface-container-lowest": "#ffffff",
+                        "background": "#fbf9f9",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#e9c349",
+                        "surface-dim": "#dbdad9",
+                        "on-tertiary-container": "#868685",
+                        "on-tertiary-fixed": "#1a1c1b",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed": "#e3e2e0",
+                        "surface-container-highest": "#e4e2e2",
+                        "on-secondary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed-variant": "#574500",
+                        "on-primary-fixed": "#171c21",
+                        "inverse-on-surface": "#f2f0f0",
+                        "on-tertiary-fixed-variant": "#464746",
+                        "error-container": "#ffdad6",
+                        "primary-fixed": "#dee3ea",
+                        "on-secondary-fixed": "#241a00",
+                        "on-primary-fixed-variant": "#42474d",
+                        "inverse-surface": "#303031",
+                        "outline": "#75777b",
+                        "tertiary-fixed-dim": "#c7c6c5"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "margin-mobile": "24px",
+                        "gutter": "32px",
+                        "margin-desktop": "80px",
+                        "container-max": "1440px",
+                        "stack-lg": "64px",
+                        "stack-sm": "16px",
+                        "stack-md": "32px"
+                    },
+                    fontFamily: {
+                        "display-lg": ["Playfair Display"],
+                        "label-md": ["Inter"],
+                        "headline-md": ["Playfair Display"],
+                        "headline-lg": ["Playfair Display"],
+                        "label-sm": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "display-lg-mobile": ["Playfair Display"]
+                    },
+                    fontSize: {
+                        "display-lg": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "1.4", "letterSpacing": "0.1em", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "1.4", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.3", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "display-lg-mobile": ["40px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: theme('colors.background'); color: theme('colors.on-background'); }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+        .nav-scrolled { background-color: theme('colors.surface'); box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.05), 0 2px 4px -2px rgb(0 0 0 / 0.05); }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col font-body-md text-body-md">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md dark:bg-primary/80 border-b border-outline-variant/30 dark:border-outline/20 transition-all duration-500 ease-in-out" id="main-header">
+<div class="flex justify-between items-center px-margin-desktop py-6 max-w-container-max mx-auto">
+<a class="font-display-lg text-headline-md tracking-tighter text-primary dark:text-surface" href="#">
+                Aura Estates
+            </a>
+<nav class="hidden md:flex items-center space-x-8">
+<a class="font-label-md text-label-md uppercase tracking-widest text-secondary dark:text-secondary-fixed border-b-2 border-secondary pb-1 hover:text-secondary transition-colors duration-300" href="#">Buy</a>
+<a class="font-label-md text-label-md uppercase tracking-widest text-on-surface dark:text-on-primary-fixed-variant hover:text-secondary transition-colors duration-300" href="#">Rent</a>
+<a class="font-label-md text-label-md uppercase tracking-widest text-on-surface dark:text-on-primary-fixed-variant hover:text-secondary transition-colors duration-300" href="#">Sell</a>
+<a class="font-label-md text-label-md uppercase tracking-widest text-on-surface dark:text-on-primary-fixed-variant hover:text-secondary transition-colors duration-300" href="#">About</a>
+<a class="font-label-md text-label-md uppercase tracking-widest text-on-surface dark:text-on-primary-fixed-variant hover:text-secondary transition-colors duration-300" href="#">Contact</a>
+</nav>
+<div class="flex items-center space-x-4">
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<a class="hidden md:inline-flex bg-primary text-on-primary px-6 py-3 font-label-md text-label-md uppercase tracking-widest hover:bg-primary-container transition-colors duration-300" href="#">
+                    List Property
+                </a>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow pt-32 pb-stack-lg">
+<!-- Page Header & Filters -->
+<section class="px-margin-desktop max-w-container-max mx-auto mb-stack-lg">
+<h1 class="font-display-lg text-display-lg text-primary mb-stack-md text-center md:text-left">Browse Our Collection</h1>
+<div class="bg-surface-container-low p-6 border border-outline-variant/30 flex flex-col md:flex-row gap-6 items-end">
+<div class="w-full md:w-1/4">
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-2 uppercase tracking-wider">Location</label>
+<div class="relative">
+<select class="w-full bg-transparent border-0 border-b border-outline-variant focus:border-secondary focus:ring-0 py-2 pl-0 pr-8 font-body-md text-primary appearance-none rounded-none cursor-pointer">
+<option>All Locations</option>
+<option>London</option>
+<option>Cotswolds</option>
+<option>Surrey</option>
+</select>
+<span class="material-symbols-outlined absolute right-0 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none" data-icon="expand_more">expand_more</span>
+</div>
+</div>
+<div class="w-full md:w-1/4">
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-2 uppercase tracking-wider">Price Range</label>
+<div class="relative">
+<select class="w-full bg-transparent border-0 border-b border-outline-variant focus:border-secondary focus:ring-0 py-2 pl-0 pr-8 font-body-md text-primary appearance-none rounded-none cursor-pointer">
+<option>Any Price</option>
+<option>£1M - £5M</option>
+<option>£5M - £15M</option>
+<option>£15M+</option>
+</select>
+<span class="material-symbols-outlined absolute right-0 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none" data-icon="expand_more">expand_more</span>
+</div>
+</div>
+<div class="w-full md:w-1/4">
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-2 uppercase tracking-wider">Property Type</label>
+<div class="relative">
+<select class="w-full bg-transparent border-0 border-b border-outline-variant focus:border-secondary focus:ring-0 py-2 pl-0 pr-8 font-body-md text-primary appearance-none rounded-none cursor-pointer">
+<option>All Types</option>
+<option>Townhouse</option>
+<option>Penthouse</option>
+<option>Manor</option>
+</select>
+<span class="material-symbols-outlined absolute right-0 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none" data-icon="expand_more">expand_more</span>
+</div>
+</div>
+<div class="w-full md:w-auto mt-4 md:mt-0">
+<button class="w-full md:w-auto bg-primary text-on-primary px-8 py-3 font-label-md text-label-md uppercase tracking-widest hover:bg-primary-container transition-colors duration-300 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="tune">tune</span>
+                        Filter
+                    </button>
+</div>
+</div>
+</section>
+<!-- Property Grid -->
+<section class="px-margin-desktop max-w-container-max mx-auto mb-stack-lg">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Listing 1 -->
+<a class="group block cursor-pointer" href="#">
+<div class="relative overflow-hidden aspect-[4/3] bg-surface-container-low mb-4">
+<img alt="Property Image" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A sprawling country manor in the Cotswolds bathed in golden hour light. The architecture features classic honey-colored stone, tall chimneys, and intricate mullioned windows. The surrounding landscape includes manicured lawns and mature oak trees, evoking a sense of heritage and quiet luxury. The lighting is soft and inviting, emphasizing the property's grandeur within a peaceful, upscale rural setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUw8bMIvkz8cPzBGtMvKTaQ2-GJN3ehX1N8MjVO9t4rukLvZ2YoP9-TbyDlz3dziXAj4gO3z38h8n-tzB4pQP3ABgTPQO4iilfOVhmFjpt2APsPunC1wPpA2u_nX-T-Ude51KgmQc03qerbiXG4tufTJ2fDQkF0QueLwjx5NE4dy54lYoazFOw5qJ1VCJXM95FPVpnUWuMt3jLs018WczGCmntKpZpgOmaIE8D6B8gnJpCvfIlvxOi1g"/>
+<div class="absolute top-4 left-4 bg-secondary text-on-secondary px-3 py-1 font-label-sm text-label-sm uppercase tracking-wider">
+                            Exclusive
+                        </div>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-primary mb-1">The Kensington Estate</h3>
+<p class="font-body-md text-on-surface-variant mb-3">Kensington, London</p>
+<div class="flex items-center gap-4 font-label-sm text-label-sm text-primary uppercase tracking-widest border-t border-outline-variant/30 pt-3">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-base" data-icon="bed">bed</span> 6</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-base" data-icon="shower">shower</span> 5</span>
+<span>£18,500,000</span>
+</div>
+</div>
+</a>
+<!-- Listing 2 -->
+<a class="group block cursor-pointer" href="#">
+<div class="relative overflow-hidden aspect-[4/3] bg-surface-container-low mb-4">
+<img alt="Property Image" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A sleek, modern penthouse interior overlooking the London skyline at dusk. Floor-to-ceiling glass windows reveal iconic city landmarks. The interior boasts minimalist, high-end furnishings with a focus on dark slate and warm metallic accents. The lighting is sophisticated and moody, highlighting the expansive space and the seamless blend of luxury urban living with breathtaking panoramic views." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzUDfJhNpimiiLS24myr7ci2nsXS9tr3pBxdgAs9eHGLLCIHmHa4KdMtGswPcc2vfC2V0PAYzVJxGNf7RHg8K_o2WktkIA4TDC4dMU4tg8sUatdbWqqchHvkbvdpi5SdMqyiUfukbb5aA5_tdKCU4M4k-z20o9zo-DNUnIehJe5LoIuSlmKnkuWRMlcsv7OVgCRkHgn7YpOFArPFRbF85OG4FyvTfom7llPkgkKEh6249XIDZD8Ehaog"/>
+<div class="absolute top-4 left-4 bg-surface text-primary px-3 py-1 font-label-sm text-label-sm uppercase tracking-wider border border-outline-variant/30">
+                            New Listing
+                        </div>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-primary mb-1">Skyline Penthouse</h3>
+<p class="font-body-md text-on-surface-variant mb-3">Mayfair, London</p>
+<div class="flex items-center gap-4 font-label-sm text-label-sm text-primary uppercase tracking-widest border-t border-outline-variant/30 pt-3">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-base" data-icon="bed">bed</span> 3</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-base" data-icon="shower">shower</span> 3.5</span>
+<span>£12,000,000</span>
+</div>
+</div>
+</a>
+<!-- Listing 3 -->
+<a class="group block cursor-pointer" href="#">
+<div class="relative overflow-hidden aspect-[4/3] bg-surface-container-low mb-4">
+<img alt="Property Image" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="An elegant Georgian townhouse exterior in Belgravia, London. The facade is pristine white stucco with black wrought iron railings and a striking black front door. The street is quiet, lined with sophisticated street lamps. The image captures a bright, crisp morning light, emphasizing the architectural precision and timeless, understated elegance characteristic of prime central London luxury real estate." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaInuNzswZ_0HxaFeuy7QLt97fF1yV-sdjmemd3gZl6YvAU_HzExFhO1GVrdMwi6DCWcPQD1bfrlkxPZhIdaj5ySchp0Fm6esBdGlBAg8JnKR6K8W7IGCPwWFbzOcx1R8Gjd25vi0BWgHe_VOOWXRDoj2ZaVGJqDIMeZdt5Ja0ZMBDD3cDOyUu0y7Okb0qh5Y1qfyUyGMBCUueaRfaLhzbvVHWLS5htJt5AUf6CFnRAtUWMpZXckuk4w"/>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-primary mb-1">Belgravia Townhouse</h3>
+<p class="font-body-md text-on-surface-variant mb-3">Belgravia, London</p>
+<div class="flex items-center gap-4 font-label-sm text-label-sm text-primary uppercase tracking-widest border-t border-outline-variant/30 pt-3">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-base" data-icon="bed">bed</span> 5</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-base" data-icon="shower">shower</span> 4</span>
+<span>£22,000,000</span>
+</div>
+</div>
+</a>
+</div>
+</section>
+<!-- Load More -->
+<div class="flex justify-center px-margin-desktop mb-stack-lg">
+<button class="border border-primary text-primary px-8 py-3 font-label-md text-label-md uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-colors duration-300">
+                Load More Properties
+            </button>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-stack-lg bg-surface-container-low dark:bg-tertiary-container border-t border-surface-container dark:border-tertiary-container">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-1 mb-8 md:mb-0">
+<a class="font-display-lg text-headline-lg text-primary dark:text-surface mb-4 block" href="#">
+                    Aura Estates
+                </a>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container">
+                    © 2024 Aura Estates. All rights reserved. Registered in England &amp; Wales.
+                </p>
+</div>
+<div class="col-span-1 md:col-span-3 flex flex-col md:flex-row gap-8 justify-end">
+<nav class="flex flex-col space-y-4">
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-surface transition-colors" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-surface transition-colors" href="#">Terms of Service</a>
+</nav>
+<nav class="flex flex-col space-y-4">
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-surface transition-colors" href="#">Cookie Policy</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-surface transition-colors" href="#">Sustainability</a>
+</nav>
+<nav class="flex flex-col space-y-4">
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-surface transition-colors" href="#">Careers</a>
+</nav>
+</div>
+</div>
+</footer>
+<script>
+        // Simple scroll effect for header
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('main-header');
+            if (window.scrollY > 50) {
+                header.classList.add('nav-scrolled');
+                header.classList.remove('bg-surface/80');
+            } else {
+                header.classList.remove('nav-scrolled');
+                header.classList.add('bg-surface/80');
+            }
+        });
+    </script>
+</body></html>
